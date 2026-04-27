@@ -1,0 +1,1 @@
+# No third-party dependencies — stdlib only (itertools, collections, json, argparse)

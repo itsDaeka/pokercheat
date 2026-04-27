@@ -1,0 +1,12 @@
+[
+  {"rank": 9, "name": "Royal Flush"},
+  {"rank": 8, "name": "Straight Flush"},
+  {"rank": 7, "name": "Four of a Kind"},
+  {"rank": 6, "name": "Full House"},
+  {"rank": 5, "name": "Flush"},
+  {"rank": 4, "name": "Straight"},
+  {"rank": 3, "name": "Three of a Kind"},
+  {"rank": 2, "name": "Two Pair"},
+  {"rank": 1, "name": "One Pair"},
+  {"rank": 0, "name": "High Card"}
+]
